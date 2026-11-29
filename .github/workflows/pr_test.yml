@@ -22,7 +22,7 @@ jobs:
             distribution: 'temurin'
 
       - name: Cache Gradle build and build directories
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/.gradle/caches
